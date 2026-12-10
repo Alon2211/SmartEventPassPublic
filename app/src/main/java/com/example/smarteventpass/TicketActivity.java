@@ -64,7 +64,7 @@ public class TicketActivity extends AppCompatActivity {
     }
 
     public void onSendSmsClick(View view) {
-        Uri smsUri = Uri.parse("smsTo:" + phone);
+        Uri smsUri = Uri.parse("smsto:" + phone);
         Intent smsIntent = new Intent(Intent.ACTION_SENDTO, smsUri);
         smsIntent.putExtra("sms_body", "היי! מגיע לאירוע " + eventName);
         startActivity(smsIntent);
